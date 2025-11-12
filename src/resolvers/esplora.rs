@@ -116,7 +116,7 @@ impl Resolver for EsploraResolver {
                         Ok(Utxo {
                             outpoint: Outpoint::new(
                                 utxo.txid,
-                                Vout::from_u32(utxo.vout.value as u32),
+                                Vout::from_u32(utxo.vout),
                             ),
                             value: Sats::from_sats(utxo.value),
                             terminal,
@@ -156,7 +156,7 @@ impl Resolver for EsploraAsyncResolver {
                 Err(err) => utxos.push(Err(ResolverError::from(err))),
                 Ok(list) => utxos.extend(list.into_iter().map(|utxo| {
                     Ok(Utxo {
-                        outpoint: Outpoint::new(utxo.txid, Vout::from_u32(utxo.vout.value as u32)),
+                        outpoint: Outpoint::new(utxo.txid, Vout::from_u32(utxo.vout)),
                         value: Sats::from_sats(utxo.value),
                         terminal,
                     })
