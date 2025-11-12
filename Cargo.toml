@@ -130,3 +130,6 @@ serde = [
 
 [package.metadata.docs.rs]
 features = ["all"]
+
+[patch.crates-io]
+bp-esplora = { git = "https://github.com/will-bitlightlabs/bp-esplora-client.git", branch = "fix/utxo-vout-type" }

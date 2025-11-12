@@ -429,8 +429,7 @@ dependencies = [
 [[package]]
 name = "bp-esplora"
 version = "0.12.0-rc.3"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65d9fd7f000e54a7a0719c1bdcdba80c7c96d2d90f499465c920a928fb495670"
+source = "git+https://github.com/will-bitlightlabs/bp-esplora-client.git?branch=fix%2Futxo-vout-type#f7a7e845497c448b8c69cf8bcdd0aac6f09634f3"
 dependencies = [
  "amplify",
  "bp-core",
